@@ -5,3 +5,5 @@
 /dist
 /build/vcredist_x86.exe
 /targets/**/*.pyc
+config.bat
+node_modules
